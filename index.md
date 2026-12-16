@@ -34,24 +34,24 @@ I am recruiting graduate students (MMath or Ph.D.)! If you are interested in wor
 
 # Teaching
 
-+------+-------------------------------------------------------------+
-| F26  | [CS 846: FMxAI](https://federico.morarocha.ca/CS846-FMxAI/) |
-+------+-------------------------------------------------------------+
++---------+-------------------------------------------------------------+
+| Fall 26 | [CS 846: FMxAI](https://federico.morarocha.ca/CS846-FMxAI/) |
++---------+-------------------------------------------------------------+
 
 # Awards
 
 +------+---------------------------------------------------------------------------------------------------------------------------------+
-| S26  | [David J. Sakrison Memorial Prize](https://www2.eecs.berkeley.edu/Students/Awards/17/)                                          |
+| 2026 | [David J. Sakrison Memorial Prize](https://www2.eecs.berkeley.edu/Students/Awards/17/)                                          |
 +------+---------------------------------------------------------------------------------------------------------------------------------+
-| S24  | [QF_Datatypes division of SMT-COMP](https://smt-comp.github.io/2024/results/qf_datatypes-single-query/)                         |
+| 2024 | [QF_Datatypes division of SMT-COMP](https://smt-comp.github.io/2024/results/qf_datatypes-single-query/)                         |
 +------+---------------------------------------------------------------------------------------------------------------------------------+
-| S24  | [Outstanding Graduate Student Peer Mentor Award](https://ga.berkeley.edu/ga-news/ga-mentorship-awards/)                         |
+| 2024 | [Outstanding Graduate Student Peer Mentor Award](https://ga.berkeley.edu/ga-news/ga-mentorship-awards/)                         |
 +------+---------------------------------------------------------------------------------------------------------------------------------+
-| S24  | [Demetri Angelakos Memorial Achievement Award](https://www2.eecs.berkeley.edu/Students/Awards/1/)                               |
+| 2024 | [Demetri Angelakos Memorial Achievement Award](https://www2.eecs.berkeley.edu/Students/Awards/1/)                               |
 +------+---------------------------------------------------------------------------------------------------------------------------------+
-| S23  | [Outstanding TA Award](https://www2.eecs.berkeley.edu/Students/Awards/13/)                                                      |
+| 2023 | [Outstanding TA Award](https://www2.eecs.berkeley.edu/Students/Awards/13/)                                                      |
 +------+---------------------------------------------------------------------------------------------------------------------------------+
-| S22  | [Outstanding GSI Award](https://gsi.berkeley.edu/programs-services/award-programs/ogsi/)                                        |
+| 2022 | [Outstanding GSI Award](https://gsi.berkeley.edu/programs-services/award-programs/ogsi/)                                        |
 +------+---------------------------------------------------------------------------------------------------------------------------------+
-| S21  | [Qualcomm Innovation Fellowship](https://www.qualcomm.com/research/research/university-relations/innovation-fellowship/winners) |
+| 2021 | [Qualcomm Innovation Fellowship](https://www.qualcomm.com/research/research/university-relations/innovation-fellowship/winners) |
 +------+---------------------------------------------------------------------------------------------------------------------------------+
