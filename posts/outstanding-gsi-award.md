@@ -1,5 +1,5 @@
 ---
-title: Won Outstanding GSI Award
+title: Won an Outstanding GSI Award
 link: Outstanding GSI Award
 date: 05/2022
 ---

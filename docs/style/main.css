@@ -52,6 +52,11 @@ p {
     margin: 0.3em 0;
 }
 
+/* Space between consecutive paragraphs, matching the profile blurb. */
+p + p {
+    margin-top: 0.6em;
+}
+
 ol, ul {
     padding-left: 1.5em;
 }

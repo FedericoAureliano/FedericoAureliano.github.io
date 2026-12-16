@@ -208,7 +208,7 @@ def build_publications_table(doc):
     """Build the publications table."""
     rows = []
     for paper in doc.papers:
-        venue = pf.Plain(pf.Str(f"{paper['venue']} {paper['year'][-2:]}"))
+        venue = pf.Plain(pf.Str(f"{paper['venue']} {paper['year']}"))
 
         # Title on the first line, authors on the next.
         title_content = [pf.Str(paper['title'])]

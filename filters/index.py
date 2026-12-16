@@ -54,7 +54,7 @@ def load_news_items(doc):
     news_items.sort(key=lambda x: x[0], reverse=True)
     pf.debug(f"  posts → {len(news_items)}")
 
-    return [(pf.Str(date.strftime('%m/%y')), link_title(title, link_text, url)) for (date, name, title, url, link_text) in news_items]
+    return [(pf.Str(date.strftime('%b %y')), link_title(title, link_text, url)) for (date, name, title, url, link_text) in news_items]
 
 def link_title(title: str, link_text: str, url: str) -> list:
     """Split a title into inline elements, linking only the phrase link_text."""

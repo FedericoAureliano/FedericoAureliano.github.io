@@ -23,35 +23,35 @@ I study automated reasoning, formal methods, and programming languages. For more
 
 # Group
 
-I am looking for graduate students (MMath or PhD) to join my group! If you are interested, please list my name as a potential advisor in your [University of Waterloo application](https://uwaterloo.ca/future-graduate-students/admissions/how-to-apply) or your [Vector Institute application](https://vectorinstitute.ai/graduate-student-application-portal/). I am currently working with:
+I am recruiting graduate students (MMath or Ph.D.)! If you are interested in working with me, please list my name as a potential advisor in your [University of Waterloo application](https://uwaterloo.ca/future-graduate-students/admissions/how-to-apply) or your [Vector Institute application](https://vectorinstitute.ai/graduate-student-application-portal/). I am currently working with:
 
-+-----------+---------------+
-| MMath     | Sophie Pavlik |
-+-----------+---------------+
-| MMath     | Lamina Zaman  |
-+-----------+---------------+
++-------+---------------+
+| MMath | Sophie Pavlik |
++-------+---------------+
+| MMath | Lamina Zaman  |
++-------+---------------+
 
 
 # Teaching
 
-+---------+-------------------------------------------------------------+
-| Fall 26 | [CS 846: FMxAI](https://federico.morarocha.ca/CS846-FMxAI/) |
-+---------+-------------------------------------------------------------+
++------+-------------------------------------------------------------+
+| F26  | [CS 846: FMxAI](https://federico.morarocha.ca/CS846-FMxAI/) |
++------+-------------------------------------------------------------+
 
 # Awards
 
 +------+---------------------------------------------------------------------------------------------------------------------------------+
-| 2026 | [David J. Sakrison Memorial Prize](https://www2.eecs.berkeley.edu/Students/Awards/17/)                                          |
+| S26  | [David J. Sakrison Memorial Prize](https://www2.eecs.berkeley.edu/Students/Awards/17/)                                          |
 +------+---------------------------------------------------------------------------------------------------------------------------------+
-| 2024 | [QF_Datatypes division of SMT-COMP](https://smt-comp.github.io/2024/results/qf_datatypes-single-query/)                         |
+| S24  | [QF_Datatypes division of SMT-COMP](https://smt-comp.github.io/2024/results/qf_datatypes-single-query/)                         |
 +------+---------------------------------------------------------------------------------------------------------------------------------+
-| 2024 | [Outstanding Graduate Student Peer Mentor Award](https://ga.berkeley.edu/ga-news/ga-mentorship-awards/)                         |
+| S24  | [Outstanding Graduate Student Peer Mentor Award](https://ga.berkeley.edu/ga-news/ga-mentorship-awards/)                         |
 +------+---------------------------------------------------------------------------------------------------------------------------------+
-| 2024 | [Demetri Angelakos Memorial Achievement Award](https://www2.eecs.berkeley.edu/Students/Awards/1/)                               |
+| S24  | [Demetri Angelakos Memorial Achievement Award](https://www2.eecs.berkeley.edu/Students/Awards/1/)                               |
 +------+---------------------------------------------------------------------------------------------------------------------------------+
-| 2023 | [Outstanding Teaching Assistant Award](https://www2.eecs.berkeley.edu/Students/Awards/13/)                                      |
+| S23  | [Outstanding TA Award](https://www2.eecs.berkeley.edu/Students/Awards/13/)                                                      |
 +------+---------------------------------------------------------------------------------------------------------------------------------+
-| 2022 | [Outstanding Graduate Student Instructor Award](https://gsi.berkeley.edu/programs-services/award-programs/ogsi/)                |
+| S22  | [Outstanding GSI Award](https://gsi.berkeley.edu/programs-services/award-programs/ogsi/)                                        |
 +------+---------------------------------------------------------------------------------------------------------------------------------+
-| 2021 | [Qualcomm Innovation Fellowship](https://www.qualcomm.com/research/research/university-relations/innovation-fellowship/winners) |
+| S21  | [Qualcomm Innovation Fellowship](https://www.qualcomm.com/research/research/university-relations/innovation-fellowship/winners) |
 +------+---------------------------------------------------------------------------------------------------------------------------------+

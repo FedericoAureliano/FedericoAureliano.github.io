@@ -70,13 +70,10 @@ section.profile {
     padding-left: 20px;
 }
 
-.blurb > p {
-    margin: 0;
-}
-
-.blurb > p + p {
-    margin-top: 0.6em;
-}
+/* Keep the blurb flush with the headshot; the space between paragraphs
+   comes from the global p + p rule (main.css). */
+.blurb > p:first-child { margin-top: 0; }
+.blurb > p:last-child  { margin-bottom: 0; }
 
 /* Collapsible sections: sections with hidden rows get a "(show more)"
    button after the table that shows all rows (see selected.html). It is
@@ -136,9 +133,12 @@ section:not(.expanded) :is(.not-selected, .not-recent) {
         padding-left: 0;
     }
 
+    /* The headshot and details sit side by side, centered as a pair. */
     .footer {
-        grid-template-columns: auto 1fr;
+        grid-template-columns: auto auto;
         grid-template-rows: 1fr auto auto auto 1fr;
+        justify-content: center;
+        column-gap: 2.5em;
         row-gap: 0.3em;
     }
 

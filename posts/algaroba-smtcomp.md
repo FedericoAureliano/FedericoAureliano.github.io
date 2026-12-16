@@ -1,6 +1,6 @@
 ---
-title: Won the QF_Datatypes division of SMT-COMP 2024
-link: QF_Datatypes division of SMT-COMP 2024
+title: Won the QF_Datatypes division of SMT-COMP
+link: QF_Datatypes division of SMT-COMP
 date: 07/2024
 ---
 
